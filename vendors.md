@@ -7,3 +7,4 @@
 - HVR (Fivetran)
 - Qlik Replicate
 - Rivery
+- IBM InfoSphere
