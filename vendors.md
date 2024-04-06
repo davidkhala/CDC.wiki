@@ -5,3 +5,5 @@
 
 # commercial
 - HVR (Fivetran)
+- Qlik Replicate
+- Rivery
